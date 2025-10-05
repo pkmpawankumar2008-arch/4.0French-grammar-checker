@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Correcteur de Grammaire Française - Outil Gratuit</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Grammaire Française</a>
+            <ul>
+                <li><a href="#" class="active">Accueil</a></li>
+                <li><a href="#">À propos</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Outils</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Outil Gratuit de Vérification de la Grammaire Française</h1>
+            <p>Collez ou écrivez votre texte en français, puis cliquez sur "Vérifier". L'outil repérera les erreurs grammaticales et proposera des explications détaillées.</p>
+        </section>
+        <section class="checker-panel">
+            <form id="grammar-form" autocomplete="off">
+                <label for="inputText">Texte original&nbsp;:</label>
+                <textarea id="inputText" placeholder="Écrivez votre texte ici..." required></textarea>
+                <button type="submit">Vérifier</button>
+            </form>
+        </section>
+        <section id="results" class="results-panel hidden">
+            <h2>Texte corrigé :</h2>
+            <div id="corrected"></div>
+            <h3>Erreurs détectées :</h3>
+            <ul id="mistakes"></ul>
+        </section>
+    </main>
+    <footer>
+        <div>
+            &copy; 2025 Correcteur de Grammaire Française. Inspiré du style Aleena English Grammar Tool.
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
